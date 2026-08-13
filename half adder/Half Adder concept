@@ -1,0 +1,6 @@
+A Half Adder adds two 1-bit binary inputs, A and B.
+
+It has two outputs:
+
+Sum = A XOR B
+Carry = A AND B
